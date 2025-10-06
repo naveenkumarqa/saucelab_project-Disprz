@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T10:48:55 IST" name="Default suite" finished-at="2025-08-21T10:49:06 IST" duration-ms="10712">
+    <groups>
+    </groups>
+    <test started-at="2025-08-21T10:48:55 IST" name="Default test" finished-at="2025-08-21T10:49:06 IST" duration-ms="10712">
+      <class name="testCase.TestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testCase.TestClass@2002fc1d]" started-at="2025-08-21T10:48:55 IST" name="setUp" finished-at="2025-08-21T10:49:02 IST" duration-ms="7357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProducts()[pri:0, instance:testCase.TestClass@2002fc1d]" started-at="2025-08-21T10:49:03 IST" name="addProducts" finished-at="2025-08-21T10:49:05 IST" duration-ms="2027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TestClass@2002fc1d]" started-at="2025-08-21T10:49:05 IST" name="tearDown" finished-at="2025-08-21T10:49:06 IST" duration-ms="1251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
